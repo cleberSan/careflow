@@ -39,11 +39,11 @@
       },
       "OCI.DotNetSDK.Keymanagement": {
         "type": "Direct",
-        "requested": "[147.1.0, )",
-        "resolved": "147.1.0",
-        "contentHash": "RJPSQeFg+jsdV1bGoS1YyFwGSJkGXyJlKI+n+d3Ncig8EQSNFNVR4/Nx33jCMV1XZcQjJRt9jI7W/aWBTOXldw==",
+        "requested": "[153.0.0, )",
+        "resolved": "153.0.0",
+        "contentHash": "WNftRJA2rOl8I/13bdolPRZt0zFItZPryIci0/UzOgUbisQ1m1pvAsoyL26b3sjupY06OIFu64kbv9NIn0TgXg==",
         "dependencies": {
-          "OCI.DotNetSDK.Common": "147.1.0"
+          "OCI.DotNetSDK.Common": "153.0.0"
         }
       },
       "Humanizer.Core": {
@@ -225,11 +225,11 @@
       },
       "OCI.DotNetSDK.Common": {
         "type": "Transitive",
-        "resolved": "147.1.0",
-        "contentHash": "m4o0On3IC/hjeGnWVa/7r2+xBZmbgvdH+CmRWP8KW0CjL4+BqV9OnXVfE1aOoxuUKovEELew7w5KM8UXGWsMyA==",
+        "resolved": "153.0.0",
+        "contentHash": "+7R5+ZrAbPU6ovKW25gD1M0RauIAZV5W9kXwtdzReHTXncKPOzb6EOimJgIPoM1x4vM7Sp1HnKqwedfriGGI5w==",
         "dependencies": {
           "NLog": "4.7.2",
-          "Newtonsoft.Json": "12.0.3",
+          "Newtonsoft.Json": "13.0.4",
           "Polly": "7.2.0",
           "Portable.BouncyCastle": "1.9.0",
           "System.ComponentModel.Annotations": "4.7.0",
