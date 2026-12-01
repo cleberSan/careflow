@@ -16,20 +16,20 @@
       },
       "Firely.Fhir.Validation.R4": {
         "type": "Direct",
-        "requested": "[3.5.0, )",
-        "resolved": "3.5.0",
-        "contentHash": "AmH4bqjqLKoABUJyr1i30rLltu3hyEVoeeB8/TeK62BI4rO6YmsM+dDrgU0bKxowSg1H1vULhP1Ir2MgWoDVHg==",
+        "requested": "[3.7.0, )",
+        "resolved": "3.7.0",
+        "contentHash": "kwjFopLjPKMWzmvucZj9YT0HD4L8LjHS/wL8q7xFzbKdxcDL0iZXqAITvlkzPPOSfMOCLvLWvO5GPEoa26M/4A==",
         "dependencies": {
-          "Firely.Fhir.Validation": "3.5.0",
-          "Firely.Fhir.Validation.Compilation": "3.5.0",
-          "Hl7.Fhir.R4": "6.6.0"
+          "Firely.Fhir.Validation": "3.7.0",
+          "Firely.Fhir.Validation.Compilation": "3.7.0",
+          "Hl7.Fhir.R4": "6.9.0"
         }
       },
       "Hl7.Fhir.Specification.Data.R4": {
         "type": "Direct",
-        "requested": "[6.7.0, )",
-        "resolved": "6.7.0",
-        "contentHash": "arZAsT0aCDo9v/G8gO81lZHCrO7wATVNbB9jkR8iILJ++HVOHpxnrTXMnFw5IANJo11ggoO2+heMEOdh0WUB4Q=="
+        "requested": "[6.9.0, )",
+        "resolved": "6.9.0",
+        "contentHash": "T8vQsjrKu6Vzh/NS9YPVT4nuXuiBRnwhoEt2D2ey8iZHx0ypyVF4yCIxvGX5/Yh6IA9+YQviE4fhZyCfSrcXFQ=="
       },
       "xunit.v3": {
         "type": "Direct",
@@ -42,36 +42,36 @@
       },
       "Fhir.Metrics": {
         "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "SxpoHR46khpzQG4rOX+rJduPeuH3h9rEpEoguraOft24E0tMnnDk8CuTMVF3fMudsdyo5addKBf+wGngWHwgOQ=="
+        "resolved": "1.4.1",
+        "contentHash": "WM7OjV9WSY8K/qDRAt6ZyZOMMj/CWpw6LzvbsUA3NK5YDQ1nfh4TSKlzc1es5KWTUUVtylEtpYxnZ8/lkDRDJA=="
       },
       "Firely.Fhir.Validation": {
         "type": "Transitive",
-        "resolved": "3.5.0",
-        "contentHash": "nCntXZdQnpHn2W4hoO22dv40XHvt5gkf49dIVfbCwjtwztQEgRTJW6RAcUdA2KctnWEIA6cnbR5KXjdXGMde/A==",
+        "resolved": "3.7.0",
+        "contentHash": "VSoAkafCMDhXpoeZfm2ZIj3C5d6mKS+bXa9M+VWRlEFY0fiOQWFFPmpbaLi5whBJ694JEGvsxj4wMppvvgEcFA==",
         "dependencies": {
-          "Hl7.Fhir.Base": "6.6.0",
-          "MessagePack.Annotations": "3.1.10",
+          "Hl7.Fhir.Base": "6.9.0",
+          "MessagePack.Annotations": "3.1.12",
           "Newtonsoft.Json": "13.0.4",
           "System.ValueTuple": "4.6.2"
         }
       },
       "Firely.Fhir.Validation.Compilation": {
         "type": "Transitive",
-        "resolved": "3.5.0",
-        "contentHash": "nWniM4Xlcoh2g0nFkLcHMg2Wy3Md2pLpFhXh6iy3P12y4KXtsepGDoUQQ9WJ+gkEn9SLVD0ZSwPNGv+SZXmFEw==",
+        "resolved": "3.7.0",
+        "contentHash": "uZIWOpyd9JffE/Liaz2VuLdgd+GjJeh9OgUXWc1fd8EYShydoC/qjBu37BUK8trAJlFsKKRTJQ/CD4u9DzjiMw==",
         "dependencies": {
-          "Firely.Fhir.Validation": "3.5.0",
-          "Hl7.Fhir.Base": "6.6.0",
-          "Hl7.Fhir.Conformance": "6.6.0"
+          "Firely.Fhir.Validation": "3.7.0",
+          "Hl7.Fhir.Base": "6.9.0",
+          "Hl7.Fhir.Conformance": "6.9.0"
         }
       },
       "Hl7.Fhir.Base": {
         "type": "Transitive",
-        "resolved": "6.7.0",
-        "contentHash": "6TYs6hBnrQdfjivQL2dc/TFVbR9P9QklPgOiC85iZCT+aJ+/d416VoU4Yrt3TklO1gMXjjImveypWES34koZqQ==",
+        "resolved": "6.9.0",
+        "contentHash": "I98lYlkmmIOl/EHgHc5+agmgzJjBW6xfxDwV3if/PVseCIZJQT4ApDUMFFPUDq7HEGdwzHzrHKuRDJQsD2a45A==",
         "dependencies": {
-          "Fhir.Metrics": "1.4.0",
+          "Fhir.Metrics": "1.4.1",
           "Microsoft.Extensions.Caching.Memory": "10.0.9",
           "Newtonsoft.Json": "13.0.4",
           "System.ComponentModel.Annotations": "5.0.0"
@@ -79,16 +79,16 @@
       },
       "Hl7.Fhir.Conformance": {
         "type": "Transitive",
-        "resolved": "6.7.0",
-        "contentHash": "HXlrbVcMlwuOmUWxH1j1uNNf0Qs3E4KCbtJrysKoL2ksdvWalnqeN/GC2+VUFXipPUfNCula5fQ8LKMioDlNag==",
+        "resolved": "6.9.0",
+        "contentHash": "91DWFkaen3iXifjaLHO1eYc+GK4+2A0+eyw7+13uKl9Kzi6SN02QRaFmWitk4bNBxA5d4Hx1PnsjcJ3HvvgYQg==",
         "dependencies": {
-          "Hl7.Fhir.Base": "6.7.0"
+          "Hl7.Fhir.Base": "6.9.0"
         }
       },
       "MessagePack.Annotations": {
         "type": "Transitive",
-        "resolved": "3.1.10",
-        "contentHash": "3XvSeRdiR9ujCcTuijFwn2DRO8+a2S4fkNvwMaMwnXvdUJRaWAVc37scCiFME0AYLXGtnWF+GHMZT/a+i5Vv7g=="
+        "resolved": "3.1.12",
+        "contentHash": "LdI67sY7F3KK+JsrG02+DP1XFkowaZSoyfL2M88hjm1MOOsjf8amBLAJolV+zxoPUZf3uGbKzq1cMQD8PlpSpA=="
       },
       "Microsoft.ApplicationInsights": {
         "type": "Transitive",
@@ -597,7 +597,7 @@
           "CareFlow.BuildingBlocks.Messaging": "[1.0.0, )",
           "CareFlow.BuildingBlocks.Persistence": "[1.0.0, )",
           "CareFlow.Rights.Domain": "[1.0.0, )",
-          "Hl7.Fhir.R4": "[6.7.0, )",
+          "Hl7.Fhir.R4": "[6.9.0, )",
           "Microsoft.AspNetCore.Authentication.JwtBearer": "[10.0.13, )",
           "Microsoft.AspNetCore.OpenApi": "[10.0.13, )"
         }
@@ -610,11 +610,11 @@
       },
       "Hl7.Fhir.R4": {
         "type": "CentralTransitive",
-        "requested": "[6.7.0, )",
-        "resolved": "6.7.0",
-        "contentHash": "LN9YLVQUaryQaGU019xWbuxgah1hcJ/ky8ZBDbXs5RoNgQZe5BPeCJtQ0jWrCJ/ur0WWpshk4AioakjHelnhiQ==",
+        "requested": "[6.9.0, )",
+        "resolved": "6.9.0",
+        "contentHash": "BaYIzWXP0cZb+5NGQsQDbTXf3c/jYI/S574HmtKzBpNT3QpvdYPpmIo4YgTo/oJ1MpHQuaKUUBEQCYz5XJmiBQ==",
         "dependencies": {
-          "Hl7.Fhir.Conformance": "6.7.0"
+          "Hl7.Fhir.Conformance": "6.9.0"
         }
       },
       "Microsoft.AspNetCore.Authentication.JwtBearer": {
